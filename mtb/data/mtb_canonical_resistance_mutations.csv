@@ -1,0 +1,8 @@
+drug,gene,mutation,snp_id,level,mechanism,present_in_data,carriers_resistant,carriers_susceptible
+streptomycin,rpsL,Lys43Arg,781687:A>G,primary,binding of streptomycin to the 30S ribosomal subunit is prevented,True,556,27
+streptomycin,rpsL,Lys88Arg,781822:A>G,primary,same mechanism as Lys43Arg,True,103,4
+streptomycin,rrs,A1401G,1473246:A>G,primary,16S rRNA: the drug target itself is altered,True,242,50
+streptomycin,rrs,A514C,1472359:A>C,primary,16S rRNA,True,78,9
+streptomycin,rrs,C517T,1472362:C>T,primary,16S rRNA,True,41,4
+kanamycin,rrs,A1401G,1473246:A>G,primary,"cross-resistance to kanamycin, amikacin and capreomycin",True,213,8
+kanamycin,eis,"promoter mutations (g-10a, g-12t, c-14t)",,primary,overexpression of the acetyltransferase Eis; not among the SNP columns of the kanamycin table,False,,
