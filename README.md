@@ -1,7 +1,20 @@
 # Mycobacterium-tuberculosis-antibiotic-resistance
+
+
+
 Устойчивость Mycobacterium tuberculosis к антибиотикам: предсказание по однонуклеотидным полиморфизмам Контрольное задание курса «Машинное обучение в задачах геномики»
+
+
+
 Для воспроизводимого запуска анализа добавлены отдельные скрипты для пунктов 4.1–4.6 задания. Первые пять скриптов выполняют соответствующие этапы для стрептомицина; отдельный 06_kanamycin.py повторяет этапы 4.1–4.5 для канамицина. 07_compare.py формирует сравнительные таблицы двух препаратов.
+
+
+
+
 Структура проекта
+
+
+
 mtb/
 ├── data/                         # исходные файлы задания (или внешний каталог)
 ├── scripts/
@@ -18,8 +31,14 @@ mtb/
 ├── requirements.txt
 ├── mtb_resistance_colab.ipynb    # интерактивная версия анализа в Colab/Jupyter
 └── README.md
+
+
+
+
 Установка зависимостей
 python -m pip install -r requirements.txt
+
+
 Размещение данных
 По умолчанию скрипты ищут исходные файлы в data/ в корне репозитория. Если данные хранятся отдельно, задайте переменную окружения MTB_DATA_DIR, указав папку, в которой непосредственно лежат файлы mtb_streptomycin_genotypes.npz, mtb_kanamycin_genotypes.npz, mtb_phenotypes.csv, mtb_snp_annotation.tsv.gz и mtb_canonical_resistance_mutations.csv
 
